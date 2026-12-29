@@ -28,7 +28,7 @@ The application is live and accessible online:
 To test and run this project locally, clone the repository and install the required dependencies:
 
 ```bash
-git clone [https://github.com/lianafarsi/Smart-Prescription-Reader.git](https://github.com/lianafarsi/Smart-Prescription-Reader.git)
+git clone [https://github.com/norafarsi/Smart-Prescription-Reader.git](https://github.com/norafarsi/Smart-Prescription-Reader.git)
 cd Smart-Prescription-Reader
 pip install -r requirements.txt
 streamlit run app.py
